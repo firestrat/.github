@@ -1,0 +1,9 @@
+# Default org-wide CODEOWNERS
+
+* @augustin-cheron
+
+# High-sensitivity paths (always require Founder approval)
+/programs/ @augustin-cheron
+/program-v2-quasar/ @augustin-cheron
+/contracts/ @augustin-cheron
+/.github/ @augustin-cheron
